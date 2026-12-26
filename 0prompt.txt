@@ -1,0 +1,55 @@
+hacer una aplicacion apk para android con el nombre criptoparatodos.apk
+titulo de la aplicacion Cripto para todos
+todo la aplicacion descompilada en la carpeta temporal
+exclusivo para celular
+
+el icono de la aplicacion es icono.png
+ver el icono estirado ocupando toda la pantalla antes de iniciar la aplicacion y esperar 3 segundos mientras se carga la aplicacion
+al usar el teclado para ingresar un texto, ocultar el teclado luego de 3 sin presionar teclas
+ver pantalla en modo oscuro
+
+ver listado de criptomonedas extraidos de la pagina https://www.coingecko.com/
+uso sin clave de API (Público)
+actualizar los datos cada 5 minutos mientras la aplicacion esta abierta en el celular
+extraer las primeras 2000 criptomonedas
+que se conecte a internet unicamente para actualizar los datos
+si al abrir la aplicacion no hay internet, que muestre los ultimos datos extraidos, y que muestre advertencia que indique que no hay internet
+
+ver 3 solapas: cripto, favoritos, cartera
+
+solapa criptomonedas: 
+columnas a visualizar: #, criptomoneda, precio, 1h, 24h, 7d, marketcap, vol(24h), vol/marketcap, circ. supply
+cabecera de la primera columna favoritos sin texto
+formato vol/markepcap en %
+que se pueda marcar una criptomoneda como favorita
+ordenar criptomonedas por marketcap
+no dejar siempre visibles en pantalla ninguna columna
+
+solapa favoritos:
+mismo formato que solapa criptomonedas
+
+solapa cartera: 
+columnas a visualizar: #, criptomoneda, cantidad, precio, subtotal, %cartera, total
+la variable cantidad por defecto es 0 y se puede editar, quitar los decimales 0 de la derecha visibles en la columna
+y que el cuadro de edicion sea modo oscuro
+que se abra directamente el teclado numerico al visualizar cuadro de edicion
+subtotal = cantidad * precio
+total : suma de subtotal
+ordenar criptomonedas por subtotal de mayor a menor, y luego por marketcap de mayor a menor
+no dejar siempre visibles en pantalla ninguna columna
+
+agregar barra de busqueda
+que busque el texto ingresado sin importar si mayusculas, minusculas y acentos, 
+buscar inmediatamente al ingresar el texto, no es necesario el boton buscar
+agregar boton X al final de la barra para borrar todo el texto ingresado
+
+Agregar boton "❤️Donar❤️" y al hacer clic se dirija a https://sites.google.com/view/mariano-donar
+
+
+
+
+
+
+
+
+
